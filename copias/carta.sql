@@ -1,7 +1,7 @@
 -- ============================================================
 --  COPIA DE SEGURIDAD DE LA CARTA — Dairus Rosario
---  Generada automáticamente el 5/12/2026, 02:50:32
---  30 secciones · 180 productos
+--  Generada automáticamente el 6/12/2026, 02:44:01
+--  30 secciones · 181 productos
 --
 --  PARA VOLVER ATRÁS:
 --  Supabase → SQL Editor → New query → pegar todo → Run.
@@ -248,7 +248,7 @@ select c.id, v.name, v.descr, v.price, v.nota, v.ord, v.vis, v.agot, v.dest, v.f
   ('Churro acompan̈ado', 'Dulce de leche o pastelera', 1200, '', 2, true, false, false, null),
   ('Churro oreo', '', 1200, '', 3, true, false, false, null),
   ('Minis', 'Mini churros con tres dip, dulce de leche, pastelera y Nutella opcional con almíbar', 15000, '', 4, true, false, false, null),
-  ('Pastelitos criollos', '', 1500, '', 5, true, false, false, null),
+  ('Pastelitos criollos', '', 2000, '', 5, true, false, false, null),
   ('Tortas fritas', '', 500, '', 6, true, false, false, null)
 ) as v(name, descr, price, nota, ord, vis, agot, dest, foto);
 
@@ -455,8 +455,9 @@ with c as (
 )
 insert into public.products (category_id, name, description, price, price_note, sort_order, visible, sold_out, featured, image_url)
 select c.id, v.name, v.descr, v.price, v.nota, v.ord, v.vis, v.agot, v.dest, v.foto from c, (values
-  ('Salentein', '', 22000::numeric, '', 1, true, false, false, null::text),
-  ('Sidra 1888', '', 18000, '', 2, true, false, false, null)
+  ('Sidra 1888', '', 18000::numeric, '', 1, true, false, true, null::text),
+  ('dada 7 espumante dulce', '', 20000, '', 2, true, false, true, null),
+  ('Salentein', '', 22000, '', 3, true, false, false, null)
 ) as v(name, descr, price, nota, ord, vis, agot, dest, foto);
 
 -- 30. Whiskys
@@ -466,7 +467,7 @@ with c as (
 )
 insert into public.products (category_id, name, description, price, price_note, sort_order, visible, sold_out, featured, image_url)
 select c.id, v.name, v.descr, v.price, v.nota, v.ord, v.vis, v.agot, v.dest, v.foto from c, (values
-  ('Jameson', '', 8500::numeric, '', 2, true, false, false, null::text),
+  ('Jameson', '', 9000::numeric, '', 2, true, false, true, null::text),
   ('Johnnie Walker Red Label', '', 8000, '', 3, true, false, false, null)
 ) as v(name, descr, price, nota, ord, vis, agot, dest, foto);
 
