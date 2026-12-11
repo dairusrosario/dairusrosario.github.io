@@ -1,7 +1,7 @@
 -- ============================================================
 --  COPIA DE SEGURIDAD DE LA CARTA — Dairus Rosario
---  Generada automáticamente el 9/12/2026, 08:57:28
---  30 secciones · 181 productos
+--  Generada automáticamente el 10/12/2026, 11:26:45
+--  30 secciones · 183 productos
 --
 --  PARA VOLVER ATRÁS:
 --  Supabase → SQL Editor → New query → pegar todo → Run.
@@ -27,7 +27,7 @@ with c as (
 )
 insert into public.products (category_id, name, description, price, price_note, sort_order, visible, sold_out, featured, image_url)
 select c.id, v.name, v.descr, v.price, v.nota, v.ord, v.vis, v.agot, v.dest, v.foto from c, (values
-  ('Clásico', 'Infusión con 2 medias lunas/facturas', 4500::numeric, '', 1, true, false, false, null::text),
+  ('Clásico', 'Infusión con 2 medias lunas/facturas', 5000::numeric, '', 1, true, false, false, null::text),
   ('Tostadas', 'Infusión con 2 tostadas, mermelada y queso crema/dulce de leche/manteca', 6000, '', 2, true, false, false, null),
   ('Tostón', 'Infusión con 1 tostón con huevos revueltos, 2 fetas de jamón cocido, 2 fetas de queso, yogurt y granolas', 9500, '', 3, true, false, false, null),
   ('Avocado', 'Infusión con 2 huevos revueltos, palta, tomates cherry y semillas', 9500, '', 4, true, false, false, null),
@@ -346,7 +346,7 @@ with c as (
 )
 insert into public.products (category_id, name, description, price, price_note, sort_order, visible, sold_out, featured, image_url)
 select c.id, v.name, v.descr, v.price, v.nota, v.ord, v.vis, v.agot, v.dest, v.foto from c, (values
-  ('Ananá', 'Tomate, muzzarella, rúcula, peras, roquefort y nuez', 22000::numeric, 'Entera', 1, true, false, false, null::text),
+  ('Ananá', 'Tomate, muzzarella, ananá y azúcar rubia', 22000::numeric, 'Entera', 1, true, false, false, null::text),
   ('Ananá', 'Tomate, muzzarella, jamón, ananá y azúcar rubia', 15000, '½ pizza', 2, true, false, false, null),
   ('Cantimpalo', '', 22000, 'Entera', 3, true, false, false, null),
   ('Cantimpalo', '', 12000, '½ pizza', 4, true, false, false, null),
@@ -397,7 +397,9 @@ select c.id, v.name, v.descr, v.price, v.nota, v.ord, v.vis, v.agot, v.dest, v.f
   ('porroncito Heineken 330 cc', '', 6500, '', 4, true, false, false, null),
   ('Imperial Especiales 1 Lt.', '', 11000, '', 5, true, false, false, null),
   ('Imperial Golden 1 Lt.', '', 11000, '', 6, true, false, false, null),
-  ('Porroncito 340 cc', '', 6500, '', 7, true, false, false, null)
+  ('Porroncito 340 cc', '', 6500, '', 7, true, false, false, null),
+  ('Imperial IPA 1 lt.', '', 12000, '', 8, true, false, false, null),
+  ('Latas consultar stock', '', null, '', 9, true, false, false, null)
 ) as v(name, descr, price, nota, ord, vis, agot, dest, foto);
 
 -- 26. Vinos
