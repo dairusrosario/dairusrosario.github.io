@@ -1,6 +1,6 @@
 -- ============================================================
 --  COPIA DE SEGURIDAD DE LA CARTA — Dairus Rosario
---  Generada automáticamente el 30/12/2026, 04:17:41
+--  Generada automáticamente el 31/12/2026, 02:02:42
 --  30 secciones · 183 productos
 --
 --  PARA VOLVER ATRÁS:
